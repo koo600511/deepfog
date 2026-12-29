@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<title>深霧倖存</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&text=%E6%B7%B1%E9%9C%A7%E5%80%96%E5%AD%98&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body class="loading">
+<canvas id="c"></canvas>
+<div id="hud" hidden>
+  <div id="vig"></div>
+  <div id="stat"><div class="bar hp"><i id="hp"></i><b id="hpt">100</b></div><div class="bar sp"><i id="sp"></i></div>
+    <div id="mate" hidden><span id="mname">隊友</span><div class="bar"><i id="mhp"></i></div></div></div>
+  <div id="top"><div id="slots"><button data-w="0"><span>手槍</span></button><button data-w="1"><span>球棒</span></button></div></div>
+  <div id="info"><div id="quest"></div><div id="room"></div></div>
+  <button id="bpause" aria-label="暫停">選單</button>
+  <div id="cross"><i></i><i></i><i></i><i></i></div><div id="hitm"></div>
+  <div id="arrow" hidden></div>
+  <div id="ammo"><b id="mag">12</b><span id="res">60</span></div>
+  <div id="prompt" hidden><i id="pfill"></i><span id="ptxt"></span></div>
+  <div id="toast"></div>
+  <div id="downed" hidden><h2 id="dh"></h2><p id="dp"></p></div>
+  <div id="touch">
+    <div id="joy"><i id="knob"></i></div>
+    <button id="tfire">射擊</button><button id="taim">瞄準</button><button id="treload">換彈</button><button id="tcrouch">蹲下</button><button id="tuse" hidden></button>
+  </div>
+</div>
+<div id="menu" class="screen">
+  <h1>深霧倖存</h1>
+  <div id="mmain">
+    <button id="bsolo" class="pri">單人開始</button>
+    <button id="bhost">建立雙人房間</button>
+    <form id="fjoin"><input id="code" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="房間碼" aria-label="房間碼"><button>加入房間</button></form>
+    <div class="row"><button class="txt" data-open="help">操作方式</button><button class="txt" data-open="set">設定</button></div>
+    <p id="msg" role="status">載入中</p>
+  </div>
+</div>
+<div id="pause" class="screen" hidden>
+  <h2 id="pt">暫停</h2><p id="pinfo"></p>
+  <button id="bres" class="pri">繼續遊戲</button><button id="bcopy" hidden>複製邀請連結</button>
+  <div class="row"><button class="txt" data-open="help">操作方式</button><button class="txt" data-open="set">設定</button></div>
+  <button id="bquit">離開到主選單</button>
+</div>
+<div id="help" class="sheet" hidden><div>
+  <h2>操作方式</h2>
+  <dl class="desk"><dt>W A S D</dt><dd>移動</dd><dt>滑鼠左鍵／右鍵</dt><dd>射擊或揮擊／瞄準</dd><dt>Shift／C</dt><dd>跑步／蹲下</dd><dt>R</dt><dd>換彈</dd><dt>E</dt><dd>開門、窺視、補給；長按可修補或救人</dd><dt>1／2</dt><dd>手槍／球棒</dd><dt>Esc</dt><dd>選單</dd></dl>
+  <dl class="mob"><dt>左側拖曳</dt><dd>移動，推到底會跑步</dd><dt>右側拖曳</dt><dd>轉動視角</dd><dt>射擊鍵</dt><dd>按住可同時拖曳瞄準</dd><dt>右側中間</dt><dd>靠近門窗、補給或隊友時出現互動鍵</dd></dl>
+  <p>殭屍會看也會聽。開槍最吵，跑步次之，蹲下走路幾乎沒有聲音。</p>
+  <button data-close>關閉</button></div></div>
+<div id="set" class="sheet" hidden><div>
+  <h2>設定</h2>
+  <label>視角靈敏度<input type="range" id="s_sens" min="0.3" max="2.5" step="0.1"></label>
+  <label>音量<input type="range" id="s_vol" min="0" max="1" step="0.05"></label>
+  <label>輔助瞄準<select id="s_assist"><option value="0">關閉</option><option value="1">弱</option><option value="2">標準</option><option value="3">強</option></select></label>
+  <label>畫質<select id="s_gfx"><option value="auto">自動</option><option value="low">省電</option><option value="high">高</option></select></label>
+  <label>血腥效果<input type="checkbox" id="s_blood"></label>
+  <button data-close>關閉</button></div></div>
+<div id="rotate"><p>請把手機轉成橫向</p></div>
+<div id="fatal" hidden></div>
+<script>addEventListener('error',function(e){if(!window.__ready){var f=document.getElementById('fatal');f.hidden=false;f.textContent='遊戲載入失敗。請確認網路連線，並使用較新版的瀏覽器重新開啟。'}},true)</script>
+<script type="module" src="js/main.js"></script>
+</body></html>
