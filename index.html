@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <title>深霧倖存</title>
@@ -146,6 +146,27 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}dt{font:400 18px/1.4
 .istouch #acts{position:fixed;right:calc(var(--sr) + 10px);top:42px;margin:0;gap:2px;animation:none;transform:none}.istouch #acts button{width:44px;height:44px;justify-content:center;background:radial-gradient(circle,#04070a8c 35%,#04070a00 70%)}.istouch #acts .g{display:block;width:23px;height:23px;filter:drop-shadow(0 1px 2px #000)}.istouch #bjob,.istouch #acts span{display:none}
 .istouch #bui{bottom:auto;top:98px;padding:6px 22px 14px}.istouch #bbar{margin:1px 0}.istouch #bbar button{width:46px;height:46px;font-size:13px!important}.istouch #bbar .p{width:28px;height:28px}.istouch #bhint,.istouch #bmat{font-size:14.5px;line-height:1.15}
 @media (max-width:760px){.istouch #tc{left:calc(50% - 60px)}.istouch #gun{right:72px;flex-direction:column;gap:0}.istouch #slots button{height:32px;padding:6px 9px}.istouch #bui{left:calc(var(--sl) + 216px);transform:none}.istouch #tc #clock{display:block}}
+/* ---- 技能樹 ---- */
+.sheet #ptabs [data-p]{position:relative}#ptabs .new::after{content:"";position:absolute;right:1px;top:-1px;width:11px;height:11px;border-radius:50% 44% 52% 48%;background:#c0301c;box-shadow:0 0 0 2px #efe3c4}
+.tp{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-bottom:12px}.tp>b{display:grid;place-items:center;flex:none;width:58px;height:56px;font:400 30px/1 var(--hand);color:#8d2416;background:var(--im9) center/100% 100%;filter:grayscale(.7)}.tp.has>b{filter:none}.tp p{flex:1 1 260px;font-size:20px;line-height:1.35}.tp small{display:block;font-size:15.5px;color:#5d4a33}
+.tree{display:grid;grid-template-columns:repeat(3,1fr);gap:0 24px}.br ol{list-style:none;margin:0;padding:0}.br h3{display:flex;align-items:center;gap:10px;margin:0 0 8px!important;padding-bottom:5px;border-bottom:2px solid #2b201655;font-size:24px!important;color:#8d2416}.br h3 small{margin-left:auto;font-size:17px;color:#5d4a33}.br h3 .g{width:22px;height:22px}
+.br li{position:relative;padding-bottom:11px}.br li+li::before{content:"";position:absolute;left:27px;top:-11px;height:11px;border-left:2.5px dashed #2b201666}.br li.got+li::before{border-left:3px solid #a5281a}
+#pbody .br button{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:7px 12px;text-align:left;font-size:16px;line-height:1.35;color:#4d3c28;opacity:1;background:#2b20160f;border:1.5px solid #2b201666;border-radius:14px 7px 12px 6px/7px 13px 6px 12px;filter:none}
+.br button b{flex:none;display:grid;place-items:center;width:32px;height:32px;font:400 18px/1 var(--hand);border:2px solid currentColor;border-radius:50% 46% 52% 48%}.br strong{display:block;font-size:19px;font-weight:400;color:var(--ink2)}
+#pbody .br .got button{background:#a5281a1c;border-color:#a5281a88}.br .got b{background:#a5281a;border-color:#a5281a;color:#f3e8cc}#pbody .br .can button{background:#f7edd2;border:2.5px solid #a5281a;box-shadow:0 2px 6px #2b201666}.br .can b,.br .can strong{color:#a5281a}#pbody .br .can button:hover{background:#fff6dc}
+#pbody .br li:not(.got):not(.can) button{border-style:dashed}#pbody .br li:not(.got):not(.can) strong{color:#4d3c28}
+@media (max-width:900px),(max-height:460px){.tree{gap:0 12px}#pbody .br button{gap:8px;min-height:52px;padding:5px 8px;font-size:14px;line-height:1.25}.br strong{font-size:16px}.br button b{width:25px;height:25px;font-size:15px}.br li{padding-bottom:8px}.br li+li::before{left:20px;top:-8px;height:8px}.br h3{font-size:19px!important}.br h3 small{font-size:15px}.tp{margin-bottom:8px}.tp>b{width:44px;height:42px;font-size:23px}.tp p{font-size:16.5px}.tp small{font-size:14px}}
+@media (max-width:560px){.tree{grid-template-columns:1fr;gap:10px}}
+/* ---- 介面整理 ---- */
+#ptabs.off::before{content:attr(data-t);font:400 25px/1.4 var(--hand);color:#8d2416;padding:2px 0 6px}
+.two2 .grid b,.grid b{padding:1px 5px 2px;border-radius:7px 4px 8px 5px;background:#f3e8cce6;text-shadow:none!important}
+.sheet label[data-v]{display:grid;grid-template-columns:1fr minmax(0,52%) 52px;gap:14px}.sheet label[data-v]::after{content:attr(data-v);text-align:right;color:#8d2416}.sheet label[data-v] input{width:100%}
+@media (min-width:760px) and (min-height:461px){#help>div{width:min(1040px,96vw)}#help dl{grid-template-columns:auto 1fr auto 1fr;gap:5px 16px}#help p{margin:0}}
+@media (max-height:820px) and (min-height:461px) and (min-width:701px){.cards:has(.card:nth-child(2):last-child) .card{--ph:128px;min-height:0}.who{margin-bottom:10px}.cards{margin-bottom:10px}.steps{margin-bottom:6px}#pbody .path .card{min-height:0}}
+@media (max-height:460px){body:not(.istouch) #mapw{zoom:.72}body:not(.istouch) #stat{zoom:.85}.tp{margin-bottom:4px}#pbody .br button{min-height:46px;padding:3px 8px}.br li{padding-bottom:6px}.br li+li::before{top:-6px;height:6px}}
+#touch #tuse::after{content:"";position:absolute;left:18px;right:18px;bottom:7px;height:4px;background:#a5301f;transform:scaleX(var(--f,0));transform-origin:0 50%}
+.sheet{overflow-x:hidden}#ptabs button{white-space:nowrap}
+@media (max-width:640px){.sheet{padding:4px}#ptabs [data-p] .g{display:none}.sheet #ptabs [data-p]{font-size:18px;padding:4px 9px 7px}.sheet #ptabs{gap:2px}.sheet #ptabs #pclose{font-size:16px;padding:4px 12px 6px}.tree{gap:0 8px}}
 
 .loading #mmain button,.loading #mmain input,.loading #fjoin{visibility:hidden}</style>
 
@@ -166,7 +187,7 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}dt{font:400 18px/1.4
   <button id="skill" hidden aria-label="技能"><i class="p ic" style="--n:5"></i><svg class="cd" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27"/></svg><b id="skt"></b><kbd>Q</kbd><span id="skn"></span></button>
   <div id="gun"><div id="slots"><button data-w="0"><i></i><kbd>1</kbd></button><button data-w="1"><i></i><kbd>2</kbd></button><button data-w="2"><i></i><kbd>3</kbd></button></div>
     <div id="pistol"><i id="cur"></i><div id="ammo"><b id="mag">12</b><span id="res">/ ∞</span><span id="wname"></span></div></div>
-    <div id="acts"><button id="bbuild" aria-label="建築"><i class="g" style="--n:2"></i><kbd>B</kbd><span>建築</span></button><button id="bbag" aria-label="背包"><i class="g" style="--n:3"></i><kbd>Tab</kbd><span>背包</span></button><button id="bjob" aria-label="等級與職業"><i class="g" style="--n:15"></i><kbd>K</kbd><span>職業</span></button><button id="bview" aria-label="切換視角"><i class="g" style="--n:4"></i><kbd>V</kbd><span>視角</span></button><button id="bpause" aria-label="選單"><i class="g" style="--n:5"></i><kbd>Esc</kbd><span>選單</span></button></div></div>
+    <div id="acts"><button id="bbuild" aria-label="建築"><i class="g" style="--n:2"></i><kbd>B</kbd><span>建築</span></button><button id="bbag" aria-label="背包"><i class="g" style="--n:3"></i><kbd>Tab</kbd><span>背包</span></button><button id="bjob" aria-label="等級與職業"><i class="g" style="--n:15"></i><kbd>K</kbd><span>角色</span></button><button id="bview" aria-label="切換視角"><i class="g" style="--n:4"></i><kbd>V</kbd><span>視角</span></button><button id="bpause" aria-label="選單"><i class="g" style="--n:5"></i><kbd>Esc</kbd><span>選單</span></button></div></div>
   <div id="cross"><i></i><i></i><i></i><i></i><s></s></div><div id="hitm"></div><svg id="ring" viewBox="0 0 60 60"><circle cx="30" cy="30" r="26"/></svg>
   <div id="arrow" hidden></div><div id="home" hidden></div>
   <div id="prompt" hidden><kbd>E</kbd><span id="ptxt"></span><i id="pfill"></i></div>
@@ -188,7 +209,7 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}dt{font:400 18px/1.4
   </div>
 </div>
 <div id="pick" class="screen" hidden><h2>選擇角色</h2><p id="pickt"></p><div id="picks"><button data-sex="m"><b>警察</b><span>男</span></button><button data-sex="f"><b>燈塔維修員</b><span>女</span></button></div><div id="pickb"><button id="pickback">返回</button><button id="pickgo" class="hot">進入遊戲</button></div></div>
-<div id="panel" class="sheet" hidden><div><div id="ptabs"><button data-p="bag"><i class="g" style="--n:3"></i>背包</button><button data-p="hero"><i class="g" style="--n:15"></i>等級職業</button><button id="pclose" aria-label="關閉">關閉<kbd>Esc</kbd></button></div><div id="pbody"></div></div></div>
+<div id="panel" class="sheet" hidden><div><div id="ptabs"><button data-p="bag"><i class="g" style="--n:3"></i>背包</button><button data-p="hero"><i class="g" style="--n:15"></i>等級職業</button><button data-p="tree"><i class="g" style="--n:1"></i>技能樹</button><button id="pclose" aria-label="關閉">關閉<kbd>Esc</kbd></button></div><div id="pbody"></div></div></div>
 <div id="pause" class="screen" hidden>
   <h2 id="pt">暫停</h2><p id="pinfo"></p>
   <div class="list"><button id="bres" class="lead"><i class="g" style="--n:6"></i><span>繼續遊戲</span></button><button id="bopen" hidden><i class="g" style="--n:8"></i><span>邀請隊友</span></button><button id="bcopy" hidden><i class="g" style="--n:12"></i><span>複製邀請連結</span></button>
@@ -197,14 +218,15 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}dt{font:400 18px/1.4
 </div>
 <div id="help" class="sheet" hidden><div>
   <h2>操作方式</h2>
-  <dl class="desk"><dt>W A S D</dt><dd>移動</dd><dt>滑鼠左鍵／右鍵</dt><dd>射擊或揮擊／瞄準</dd><dt>Shift</dt><dd>跑步</dd><dt>空白鍵</dt><dd>跳躍；跳起時往前推可攀上車子、圍牆、屋簷</dd><dt>V</dt><dd>切換第一／第三人稱</dd><dt>K／Q</dt><dd>等級職業／使用職業技能</dd><dt>C</dt><dd>蹲下</dd><dt>R</dt><dd>換彈</dd><dt>E</dt><dd>開門、窺視、搜索、爬梯子；長按可修補或救人</dd><dt>1／2／3</dt><dd>手槍／球棒／斧頭</dd><dt>B</dt><dd>建築模式：數字鍵選擇，左鍵放置，R 旋轉，右鍵離開</dd><dt>Tab／H／F</dt><dd>背包／使用繃帶／手電筒</dd><dt>Esc</dt><dd>選單</dd></dl>
-  <dl class="mob"><dt>左側拖曳</dt><dd>移動，推到底會跑步</dd><dt>右側拖曳</dt><dd>轉動視角</dd><dt>射擊鍵</dt><dd>按住可同時拖曳瞄準</dd><dt>點下方武器</dt><dd>切換手槍、球棒、斧頭</dd><dt>紅字紙條</dt><dd>靠近門窗、補給、梯子或隊友時出現</dd></dl>
+  <dl class="desk"><dt>W A S D</dt><dd>移動</dd><dt>滑鼠左鍵／右鍵</dt><dd>射擊或揮擊／瞄準</dd><dt>Shift</dt><dd>跑步</dd><dt>空白鍵</dt><dd>跳躍；跳起時往前推可攀上車子、圍牆、屋簷</dd><dt>V</dt><dd>切換第一／第三人稱</dd><dt>K／Q</dt><dd>等級職業與技能樹／使用職業技能</dd><dt>C</dt><dd>蹲下</dd><dt>R</dt><dd>換彈</dd><dt>E</dt><dd>開門、窺視、搜索、爬梯子；長按可修補或救人</dd><dt>1／2／3</dt><dd>手槍／球棒／斧頭</dd><dt>B</dt><dd>建築模式：數字鍵選擇，左鍵放置，R 旋轉，右鍵離開</dd><dt>Tab／H／F</dt><dd>背包／使用繃帶／手電筒</dd><dt>Esc</dt><dd>選單</dd></dl>
+  <dl class="mob"><dt>左側拖曳</dt><dd>移動，推到底會跑步</dd><dt>右側拖曳</dt><dd>轉動視角</dd><dt>射擊鍵</dt><dd>按住可同時拖曳瞄準</dd><dt>點下方武器</dt><dd>切換手槍、球棒、斧頭</dd><dt>點左上角角色卡</dt><dd>等級職業與技能樹</dd><dt>紅字紙條</dt><dd>靠近門窗、補給、梯子或隊友時出現</dd></dl>
   <p>拿斧頭對著樹揮就能砍樹。木材用來蓋牆、樓板和樓梯，樹木四天後會長回來。</p><p>蹲進灌木叢，殭屍很難發現你。瞭望塔、貨櫃和每棟房子的屋頂都爬得上去，但會花體力，殭屍也會慢慢跟上來。</p><p>建築模式對準門洞或窗洞，就能裝上門、窗或牆；屋頂和陽台也能蓋，陷阱同樣可以放。</p><p>安全屋裡的沙發和冰箱可以推去擋門，櫃子可以搜索。夜晚殭屍更快更多；當晚全員倒下，會回到早上的進度。</p><p>殭屍會看也會聽。開槍最吵，砍樹和跑步次之，蹲下走路幾乎沒有聲音。</p>
   <button data-close>關閉</button></div></div>
 <div id="set" class="sheet" hidden><div>
   <h2>設定</h2>
   <label>視角靈敏度<input type="range" id="s_sens" min="0.3" max="2.5" step="0.1"></label>
-  <label>音量<input type="range" id="s_vol" min="0" max="1" step="0.05"></label>
+  <label>音效音量<input type="range" id="s_vol" min="0" max="1" step="0.05"></label>
+  <label>音樂音量<input type="range" id="s_mus" min="0" max="1" step="0.05"></label>
   <label>第一人稱<input type="checkbox" id="s_fp"></label>
   <label>小地圖<input type="checkbox" id="s_map"></label>
   <label>輔助瞄準<select id="s_assist"><option value="0">關閉</option><option value="1">弱</option><option value="2">標準</option><option value="3">強</option></select></label>
@@ -216,14 +238,14 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}dt{font:400 18px/1.4
 <script>addEventListener('error',function(e){if(!window.__ready){var f=document.getElementById('fatal');f.hidden=false;f.textContent='遊戲載入失敗。請確認網路連線，並使用較新版的瀏覽器重新開啟。'}},true)</script>
 <script>
 (async () => {
-  const F = [["app.txt",1688608,"d352cf69"],["data0.txt",7556697,"0e349ed8"],["data1.txt",8160790,"4bd111f8"]], all = F.reduce((a, f) => a + f[1], 0), got = F.map(() => 0), msg = document.getElementById('msg'), bar = document.querySelector('#load i');
+  const F = [["app.txt",1704504,"9fdea703"],["data0.txt",7556697,"0e349ed8"],["data1.txt",7788402,"5611020d"],["data2.txt",3786385,"fb8e686b"]], all = F.reduce((a, f) => a + f[1], 0), got = F.map(() => 0), msg = document.getElementById('msg'), bar = document.querySelector('#load i');
   const show = () => { const p = Math.min(1, got.reduce((a, b) => a + b) / all); msg.textContent = '下載遊戲資料 ' + Math.floor(p * 100) + '%'; bar.style.transform = 'scaleX(' + Math.max(.02, p) + ')'; };
   const one = async (i, u) => {
     const ac = new AbortController(); let t = setTimeout(() => ac.abort(), 20000), n = 0; got[i] = 0; const r = await fetch(u, { signal: ac.signal }); if (!r.ok) throw u;
     const rd = r.body.getReader(), out = []; for (;;) { const { done, value } = await rd.read(); if (done) break; clearTimeout(t); t = setTimeout(() => ac.abort(), 20000); out.push(value); n += value.length; got[i] = n; show(); }
     clearTimeout(t); if (n !== F[i][1]) throw u; return new Blob(out).text();
   };
-  const get = i => one(i, 'https://cdn.jsdelivr.net/gh/koo600511/deepfog@f86931b77df04cfb72afd4a054f40ca237bc33bb/' + F[i][0]).catch(() => one(i, F[i][0] + '?' + F[i][2]));
+  const get = i => one(i, 'https://cdn.jsdelivr.net/gh/koo600511/deepfog@e33439efe604da90750158576c97f0b80a7d4090/' + F[i][0]).catch(() => one(i, F[i][0] + '?' + F[i][2]));
   try {
     show(); const [app, ...P] = await Promise.all(F.map((f, i) => get(i))), [css, map, boot] = app.split('\n@@@@\n'); window.__P = P; msg.textContent = '載入中';
     const add = (tag, txt, type) => { const e = document.createElement(tag); if (type) e.type = type; e.textContent = txt; document.head.append(e); }; add('style', css); add('script', map, 'importmap'); add('script', boot, 'module');
