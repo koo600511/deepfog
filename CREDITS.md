@@ -57,3 +57,10 @@
 
 - 介面圖示、面板素材、職業插圖：由 ChatGPT 圖像生成，程式裁切（art/ui.py）
 - 角色、殭屍、武器、建築：Blender 製作
+
+## 背景音樂
+- 《Fog Shelter - Menu and Day》《Fog Shelter - Night and Boss》：以 Suno（免費方案，僅限非營利使用）生成，剪輯成主選單、白天、夜晚、王戰四段循環
+
+## 新增音效（Freesound，CC0）
+- 無人機啟動與飛行：683300 Dji Mavic Mini 2 take-off
+- 介面紙張聲：353125 Paper Rustle、369960 Umblättern (kurz)
