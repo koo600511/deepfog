@@ -64,3 +64,17 @@
 ## 新增音效（Freesound，CC0）
 - 無人機啟動與飛行：683300 Dji Mavic Mini 2 take-off
 - 介面紙張聲：353125 Paper Rustle、369960 Umblättern (kurz)
+- 霰彈槍：773873 shotgun shoot
+- 衝鋒槍：165390 Classic Gunshot
+- 步槍：163460 Sniper Shot
+- 十字弓：752211 Crossbow Fire XI
+- 魚叉砲：468854 29_Disparo_Arpon
+- 電鋸：118972 Chainsaw
+- 火焰噴射器：490166 Flamethrower
+- 冷凍槍：371839 J7_fire extinguisher
+- 電磁砲：483883 Charge up、881279 Lightning Gun Shot
+- 釘槍：131304 air_nailer_single_shot_1
+- 深淵之書：151709 Cthulhu Roar、351373 TentacleSnap
+
+## 新增武器
+- 9 種特殊造型由 ChatGPT 出設計圖，Blender 建模；霰彈槍、衝鋒槍、步槍直接在 Blender 建模（art/arms.py）
