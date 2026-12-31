@@ -18,6 +18,7 @@
 
 - 女主角、聽行者、吐酸者、巨力者、斧頭、球棒：設計圖由使用者以 GPT 產生，在 Blender 建模、上骨架（art/sheet.py、art/melee.py）
 - 四款車輛、道具、海邊樓房、加油站、超市、檢查哨：設計圖由使用者以 GPT 產生，在 Blender 建模；部分貼圖取自設計圖（art/atlas.py、art/modern.py）
+- 溺水船長、燈塔守望者、深淵之母、八把結合武器與船錨：設計圖由使用者以 GPT 產生，在 Blender 建模、上骨架（art/bcrop.py、art/sheet3d.py、art/mix.py）
 
 - 戰鬥介面與選單的紙張、素描圖示：由使用者以 GPT 產生，在 Blender 裁切合成（art/paper.py、art/sheet.py）
 
